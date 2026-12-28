@@ -26,9 +26,9 @@ env/
 Thumbs.db
 desktop.ini
 
-# Resultados temporários
+# Resultados temporários (os .npz finais de results/ são versionados)
 *.npy
-*.npz
+results/quick/
 
 # LaTeX
 paper/*.aux
